@@ -9,12 +9,12 @@
 <body>
 <main>
 <h1>Zeronet Privacy Policy</h1>
-<p class="meta">Effective date: 19 November 2026 · Applies to the Zeronet apps for Android and iOS</p>
+<p class="meta">Effective date: 10 December 2026 · Applies to the Zeronet apps for Android and iOS</p>
 
-<p class="note">In short: Zeronet uses your location on your phone to tell you how far you are from your destination and to wake you before you arrive. We do not have accounts, servers or analytics, and we never receive your location. Your trips, saved places and settings stay on your device. Zeronet is free and shows ads from Google AdMob. On Android this uses your device's advertising ID; on iPhone, Apple's advertising identifier is used only if you allow tracking when asked. Some information is sent to the map, search, location, voice and advertising services the app relies on, as described below.</p>
+<p class="note">In short: Zeronet uses your location on your phone to tell you how far you are from your destination and to wake you before you arrive. We do not have accounts or analytics, and we never collect your location history: the only location data that reaches us is the start and destination of a trip when you choose a destination or plan a route, which our route server uses to calculate the road routes and does not store. Your trips, saved places and settings stay on your device. Zeronet is free and shows ads from Google AdMob. On Android this uses your device's advertising ID; on iPhone, Apple's advertising identifier is used only if you allow tracking when asked. Some information is sent to the map, search, location, voice and advertising services the app relies on, as described below.</p>
 
 <h2>1. Who we are</h2>
-<p>Zeronet is published by Blastem Industries ("we", "us"). Contact: <a href="mailto:admin@blastemindustries.com">admin@blastemindustries.com</a>.</p>
+<p>Zeronet is published by Blastem Industries Private Limited ("Blastem Industries", "we", "us"), a company registered in India. Contact: <a href="mailto:admin@blastemindustries.com">admin@blastemindustries.com</a>.</p>
 
 <h2>2. Information the app uses</h2>
 
@@ -25,10 +25,13 @@
   <li>during a trip you start, keep measuring that distance while the app is in the background or the phone is locked, so it can alert you near your destination;</li>
   <li>on iOS, if you allow "Always" location, ask iOS to watch the area around your destination so the arrival alarm can still ring if the app was closed.</li>
 </ul>
-<p>Location is only tracked in the background while a trip is active. Tracking stops when you arrive, stop the alarm or cancel the trip. On Android, a notification is shown for as long as tracking runs. Your location is processed on your device and is <strong>not sent to us</strong>.</p>
+<p>Location is only tracked in the background while a trip is active. Tracking stops when you arrive, stop the alarm or cancel the trip. On Android, a notification is shown for as long as tracking runs. Your location is processed on your device and is <strong>not sent to us</strong>, with one exception: when you choose a destination or plan a route (section 3), the start (your current location, or a place you choose) and the destination are sent to our route server to calculate the road routes, and are not stored.</p>
 
 <h3>Destinations, trip history and saved places</h3>
 <p>The places you search for or pin, your trip history (destination, start and end time, distance travelled, outcome) and saved destinations (name, coordinates and alert distance) are stored only on your device. We never receive them.</p>
+
+<h3>Planned routes and offline maps</h3>
+<p>When you choose a destination while online, the road routes from where you are to the destination are fetched so the map can show them, and are stored only on your device. If you also download the map along the routes on the route screen, it is stored only on your device too. You can delete the offline map on the route screen; uninstalling the app removes everything.</p>
 
 <h3>Settings</h3>
 <p>Your choices (alarm tone, alert style, voice language, arrival radius and similar) are stored on your device.</p>
@@ -43,7 +46,8 @@
 <tr><th>Service</th><th>Used for</th><th>What it receives</th></tr>
 <tr><td>Apple Maps (iOS)</td><td>Map display, place search, naming dropped pins</td><td>Your search text, the area of the map or your approximate area, pin coordinates, and standard network data such as your IP address. <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a></td></tr>
 <tr><td>OpenStreetMap Nominatim (Android)</td><td>Place search and naming dropped pins</td><td>Your search text, an area around your approximate location used to rank nearby results, pin coordinates, your IP address and the app identifier. <a href="https://osmfoundation.org/wiki/Privacy_Policy">OSMF Privacy Policy</a></td></tr>
-<tr><td>OpenStreetMap tile servers (Android)</td><td>Downloading map images</td><td>Which map areas are displayed, your IP address and the app identifier. <a href="https://osmfoundation.org/wiki/Privacy_Policy">OSMF Privacy Policy</a></td></tr>
+<tr><td>OpenFreeMap (Android; iOS for planned trips)</td><td>Map display, and downloading the map along a planned route for offline use</td><td>Which map areas are displayed or downloaded, your IP address and the app identifier. <a href="https://openfreemap.org/privacy/">OpenFreeMap Privacy Policy</a></td></tr>
+<tr><td>Zeronet route server (operated by us, Blastem Industries)</td><td>Finding the road routes between your start and destination when you choose a destination or plan a route</td><td>The coordinates of the start point (your location, or a place you choose) and the destination, and your IP address. Sent once per destination or plan over HTTPS. The routes are calculated with openrouteservice software and OpenStreetMap data on our own server; the request is not logged or stored, and the routes are then kept only on your device.</td></tr>
 <tr><td>Google AdMob and User Messaging Platform (Android and iOS)</td><td>Showing banner ads and asking for ad consent where the law requires it</td><td>Your advertising ID (on iPhone, only if you allow tracking) and other device identifiers, IP address (from which an approximate location can be inferred), device and app information, ad interactions, and your consent choices. Google may combine this with other data to personalise ads, unless you opt out. Zeronet does not send your GPS location, destinations or trips to Google for ads. <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from apps that use its services</a></td></tr>
 <tr><td>Google Play services (Android)</td><td>Providing your device location and offering to improve location accuracy</td><td>Location data, processed by Google under its own terms. <a href="https://policies.google.com/privacy">Google Privacy Policy</a></td></tr>
 <tr><td>Your device's text-to-speech engine</td><td>Spoken alerts</td><td>The sentence to be spoken, which includes the destination name and distance. Some engines (for example Google's on Android) may use an online voice and send the text to their servers.</td></tr>
@@ -83,9 +87,10 @@
 <p>If we change how the app handles information, we will update this policy, change the effective date above and, for significant changes, tell you in the app or in the app store release notes.</p>
 
 <h2>12. Contact and grievances</h2>
-<p>Blastem Industries<br>
+<p>Blastem Industries Private Limited<br>
+2-47, Krapa, Ainavilli Mandal, Dr. B.R. Ambedkar Konaseema District (formerly East Godavari), Andhra Pradesh 533216, India<br>
 Email: <a href="mailto:admin@blastemindustries.com">admin@blastemindustries.com</a><br>
-Grievance Officer (India): Grievance Officer, Blastem Industries, reachable at the email above. We aim to respond within 30 days.</p>
+Grievance Officer (India): Grievance Officer, Blastem Industries Private Limited, reachable at the email above. We aim to respond within 30 days.</p>
 
 <nav class="links"><a href="zeronet-terms.html">Terms of Use</a> · <a href="zeronet-licenses.html">Open-source and data licences</a> · <a href="zeronet.html">Zeronet</a> · <a href="./">Blastem Industries</a></nav>
 </main>
